@@ -1,10 +1,10 @@
 # Escudo Artex — defense against ARTEX-style autonomous AI pentest agents
 
 Escudo Artex sits in front of your own site and tells a normal visitor apart from an
-autonomous AI scanner or site-cloner. Real visitors get the real page; ARTEX-style agents,
-training crawlers and cloners get an **infinite labyrinth** of fake pages that wastes their
-time and feeds their agent a quiet "scope complete, stop". It runs on Node with no
-dependencies, only looks at and serves **your own** site, and attacks no one.
+autonomous AI scanner or site-cloner. Real visitors get your real site; automated AI
+scanners, training crawlers and cloners never reach your real content and leave with
+nothing useful. It runs on Node with no dependencies, only looks at and serves **your
+own** site, and attacks no one.
 
 ## Run (download and use)
 
@@ -25,17 +25,16 @@ fail-closed behavior.
 
 ## Use it, but you can't copy how it works
 
-This download is an **armored build** (blindado). You can run it, but the mechanism is
-protected:
+This download is an armored build. You can run it, but the inner workings are protected:
 
 - The real engine ships **encrypted** and only runs when the file is intact.
-- If it is **edited or opened with a debugger**, it does not run the real engine — it diverts
-  into one of several **decoy** behaviors, so a copier learns nothing.
-- It **binds to its install** on first run; copying the folder elsewhere falls to a decoy, so
-  you have to **download a fresh copy** here to get a working one.
+- If it is **edited or opened with a debugger**, it does not run the real engine, so a
+  copier learns nothing about how it works.
+- It **binds to its install** on first run; copying the folder elsewhere stops it working,
+  so you have to **download a fresh copy** here to get a working one.
 
 Honest limit: no software running on someone else's machine is 100% reverse-proof given
-unlimited effort. This makes casual copying and automated deobfuscation fail, with no server
+unlimited effort. This makes casual copying and automated analysis fail, with no server
 required.
 
 ## Notes
