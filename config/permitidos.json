@@ -1,0 +1,11 @@
+{
+  "_nota": "SOLO se mira lo que esté aquí. Equipos tuyos o que tú autorizaste. Nada más. Editado solo por Marianela.",
+  "hosts": [
+    { "nombre": "esta-mac", "host": "127.0.0.1", "autorizado_por": "Marianela", "fecha": "2026-11-30" }
+  ],
+  "firmas_artex": {
+    "user_agents": ["artex-selfupdate", "artex", "playwright"],
+    "rutas_sonda": ["/admin", "/login", "/.env", "/wp-admin", "/.git/", "/config.json", "/api/users", "/phpmyadmin", "/actuator", "/server-status"],
+    "puertos_panel_artex": [8787, 8788]
+  }
+}

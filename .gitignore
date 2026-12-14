@@ -1,0 +1,4 @@
+bin/.rf_install
+informes/
+*.log
+.DS_Store
