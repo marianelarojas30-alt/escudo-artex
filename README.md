@@ -21,17 +21,14 @@ Set `ESCUDO_SECRETO` to your own long random value (or create `config/pack.priva
 without a real secret the protected routes stay closed to everyone — correct, fail-closed
 behavior.
 
-## Use it, but you can't copy how it works
+## Use it — the mechanism is protected
 
-This download is an armored build. You can run it, but the inner workings are protected:
+The engine ships **encrypted** and runs only when the file is intact. If it is edited or opened
+with a debugger, it does not run the real engine — so **how it works cannot be read or copied**.
 
-- The real engine ships **encrypted** and only runs when the file is intact.
-- If it is **edited or opened with a debugger**, it does not run the real engine.
-- It **binds to its install**; copying the folder elsewhere stops it working, so you have to
-  **download a fresh copy** here to get a working one.
-
-Honest limit: no software running on someone else's machine is 100% reverse-proof given
-unlimited effort. This makes casual copying and automated analysis fail, with no server required.
+Honest limit: the download is free, so the file itself can be copied like any file; what is
+protected is the *mechanism* (how it works), not the bytes. No software that runs on someone
+else's machine is 100% reverse-proof given unlimited effort. No server required.
 
 ## License
 
