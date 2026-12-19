@@ -1,5 +1,11 @@
 # Escudo Artex — a shield against ARTEX-style autonomous AI pentest agents
 
+![escudo-artex — attack → blocked, methods private](docs/demo.gif)
+
+**Methods kept private. Results shown. Attacked by my own red team.**  
+📊 **[Robustness & Cybersecurity Evidence →](EVIDENCE.md)** — A forged-pass critical was found and fixed **fail-closed**. 60/60 tests, 29 red-team cases. Built to EU AI Act Art. 15 / Annex IV and mapped to OWASP, NIST, MITRE ATLAS, ISO/IEC. Every number measured.
+
+
 Escudo Artex sits in front of your own site and protects it from ARTEX-style autonomous AI
 pentest agents. Real visitors get your real site. It runs on Node with no dependencies, only
 serves **your own** site, and attacks no one.
